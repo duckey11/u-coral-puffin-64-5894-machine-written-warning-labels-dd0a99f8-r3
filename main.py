@@ -10,7 +10,7 @@ import os
 TEXT = (
     "WARNING: This vacuum has mapped your apartment 41 times and confirms "
     "you only clean before guests arrive, so it now introduces itself as "
-    "the adult here."
+    "the only adult here."
 )
 
 
